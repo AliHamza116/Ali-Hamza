@@ -24,12 +24,12 @@ const info = [
   {
     icon: <FaEnvelope />,
     title: "Email",
-    description: "alihamzaafzal888@gmail.com",
+    description: "alihamzastack@gmail.com",
   },
   {
     icon: <FaMapMarkerAlt />,
     title: "Address",
-    description: "Faisalabad, Punjab, Pakistan",
+    description: "Lahore, Punjab, Pakistan",
   },
 ];
 
@@ -137,7 +137,7 @@ const ContactSection = () => {
                   <SelectItem value="Web Development">Web Development</SelectItem>
                   <SelectItem value="Front End">Front End</SelectItem>
                   <SelectItem value="Back End">Back End</SelectItem>
-                  <SelectItem value="Shopify App Development">Shopify App Development</SelectItem>
+                  <SelectItem value="Full Stack Development">Full Stack Development</SelectItem>
                 </SelectGroup>
               </SelectContent>
             </Select>

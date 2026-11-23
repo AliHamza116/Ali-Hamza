@@ -27,8 +27,10 @@ const Home = () => {
                 <br /> <span className="text-accent">Ali Hamza</span>
               </h1>
               <p className="max-w-[500px] mb-9 text-white/80">
-                BS Computer Science Graduate From GC University Fasialabad. I excel at crafting elegant digital experience and i am proficient
-                in various programmming language and technologies.
+                BS Computer Science student at GC University Faisalabad and a
+                Full Stack MERN Developer. I build responsive web applications,
+                scalable backend APIs, and database-driven systems with clean,
+                maintainable code.
               </p>
               {/* btn and socials */}
               <div className="flex flex-col xl:flex-row items-center gap-8">

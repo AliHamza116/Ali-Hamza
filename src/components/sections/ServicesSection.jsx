@@ -8,28 +8,28 @@ const services = [
     num: "01",
     title: "Full Stack (MERN / Next.js)",
     description:
-      "Delivering end-to-end applications using MERN stack, Next.js, and pgsql database.",
+      "Building end-to-end web applications with React.js, Next.js, Node.js, Express.js, and MongoDB or PostgreSQL.",
     href: "",
   },
   {
     num: "02",
     title: "Front-End Development",
     description:
-      "Creating modern and responsive interfaces using React.js, Next.js, Framer motion and Tailwind CSS.",
+      "Creating responsive, accessible interfaces with React.js, Next.js, Tailwind CSS, MUI, and Framer Motion.",
     href: "",
   },
   {
     num: "03",
     title: "Back-End Development",
     description:
-      "Developing robust server-side logic with Node.js, Express.js, REST APIs, and GraphQL.",
+      "Developing scalable server-side logic and database-driven features with Node.js, Express.js, REST APIs, GraphQL, Prisma, and PostgreSQL.",
     href: "",
   },
   {
     num: "04",
-    title: "Shopify App Development",
+    title: "SaaS Application Development",
     description:
-      "Building Embedded Shopify apps with secure authentication, scalable architecture, and seamless store integrations.",
+      "Building maintainable SaaS products with secure authentication, API integrations, reusable components, and scalable architectures.",
     href: "",
   },
 ];

@@ -19,9 +19,9 @@ const projects = [
   {
     num: "01",
     title: "TrustDash : AI Badges & Summary",
-    category: "Shopify App",
+    category: "AI-Powered SaaS",
     description:
-      "	𝙏𝙧𝙪𝙨𝙩𝘿𝙖𝙨𝙝 a Project by 𝙆𝙞𝙣𝙚𝙩𝙚𝙘𝙠 𝙎𝙤𝙡𝙪𝙩𝙞𝙤𝙣𝙨, an AI-powered Shopify app developed at 𝙆𝙞𝙣𝙚𝙩𝙚𝙘𝙠 𝙎𝙤𝙡𝙪𝙩𝙞𝙤𝙣𝙨 alongside my team. Currently live, helping merchants boost trust, conversions, and revenue.",
+      "A production AI-powered SaaS application developed with Kineteck Solutions. It analyzes customer reviews, generates AI-driven summaries, and creates trust badges, summaries, and announcements to help online businesses improve customer confidence.",
     stack: [
       { name: "Html 5" },
       { name: "CSS" },
@@ -37,7 +37,7 @@ const projects = [
   },
   {
     num: "02",
-    title: "Smart Stock AI",
+    title: "SmartStockAI",
     category: "Inventory Management System",
     description:
       "𝙎𝙢𝙖𝙧𝙩𝙎𝙩𝙤𝙘𝙠 𝘼𝙄, is our Final Year Project (FYP), an AI-powered inventory management system built with the 𝙈𝙀𝙍𝙉 𝙎𝙩𝙖𝙘𝙠 and AI Models. It combines real-time market intelligence with inventory analytics to recommend which products businesses should invest in.",

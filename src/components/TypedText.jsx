@@ -9,7 +9,7 @@ const TypedText = ({ className }) => {
     const typed = new Typed(el.current, {
       strings: [
         "Software Engineer",
-        "Full Stack Developer",
+        "Full Stack MERN Developer",
       ],
       typeSpeed: 60,
       backSpeed: 40,

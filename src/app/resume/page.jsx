@@ -19,7 +19,6 @@ import {
   SiCplusplus,
   SiGraphql,
   SiPostgresql,
-  SiShopify,
   SiPrisma,
   SiReactrouter,
 } from "react-icons/si";
@@ -28,7 +27,7 @@ import {
 const about = {
   title: "About me",
   description:
-    "I’m not just a developer — I’m a problem solver, a creative thinker, and a continuous learner. With a strong foundation in the MERN stack, Shopify App Development and real-world experience through projects, I bring ideas to life through clean, efficient, and scalable code.I don’t just build applications. I build solutions that make an impact. Whether it's debugging a tricky issue or crafting seamless user experiences, I bring energy, curiosity, and dedication to every line of code. I’m now looking for the next challenge where I can contribute, collaborate, and create with purpose.",
+    "I'm a Full Stack MERN Developer and Software Engineer focused on building responsive, scalable, and database-driven applications. I work across React.js and Next.js interfaces, Node.js and Express.js services, REST and GraphQL APIs, and MongoDB or PostgreSQL databases. I enjoy turning real-world requirements into clean, maintainable solutions and am currently looking for opportunities where I can contribute, learn, and grow with a strong engineering team.",
   info: [
     {
       fieldName: "Name",
@@ -40,11 +39,11 @@ const about = {
     },
     {
       fieldName: "Experience",
-      fieldValue: "1+ Years",
+      fieldValue: "1+ Year",
     },
     {
       fieldName: "Email",
-      fieldValue: "alihamzaafzal888@gmail.com",
+      fieldValue: "alihamzastack@gmail.com",
     },
     {
       fieldName: "Nationality",
@@ -66,13 +65,13 @@ const experience = {
         <b style={{ color: "#00FF99" }}>Kineteck — Full Time</b>
         <br />
         <b style={{ color: "#FFFFFF" }}>
-          MERN Stack Developer | Shopify App Developer (Nov 2025 – Present)
+          MERN Stack Developer (Nov 2025 – Present)
         </b>
         <br />
-        Developed Embedded Shopify apps using React Router, Remix, React.js,
-        Node.js, and Express.js with Shopify App Template. Integrated Shopify
-        APIs (GraphQL) and worked with Prisma and pgSQL database while writing
-        clean, reusable code.
+        Developed and maintained full-stack SaaS applications using React.js,
+        Node.js, Express.js, and React Router. Built backend services, integrated
+        GraphQL and REST APIs, and managed application data with Prisma ORM and
+        PostgreSQL while creating reusable, scalable UI components.
       </li>
 
       <li>
@@ -92,12 +91,12 @@ const education = {
   icon: "/assets/resume/cap.svg",
   title: "My education",
   description:
-    "Recognized as a highly intelligent and exceptional student, consistently demonstrating brilliance, critical thinking, and academic excellence throughout the educational journey.",
+    "My academic background provides a strong foundation in computer science, software development, databases, algorithms, and problem solving.",
   items: [
     {
       institution: "GC University Faisalabad",
       degree: "BS Computer Science (BSCS)",
-      CGPA: "3.4/4.0",
+      CGPA: "3.43/4.0",
       duration: "2022 - 2026",
     },
     {
@@ -123,7 +122,7 @@ const education = {
 const skills = {
   title: "My skills",
   description:
-    "Proficient in modern development technologies with a strong command over the MERN stack, Next.js, Responsive UI design and Shopify App Development.",
+    "Full Stack development skills across modern frontend frameworks, backend services, REST and GraphQL APIs, and MongoDB or PostgreSQL databases.",
   skillList: [
     {
       icon: <FaHtml5 />,
@@ -178,8 +177,6 @@ const skills = {
       name: "next.js",
     },
     {
-      icon: <SiShopify />,
-      name: "shopify app",
     },
     {
       icon: <FaGithub />,
