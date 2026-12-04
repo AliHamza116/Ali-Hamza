@@ -27,10 +27,7 @@ const Home = () => {
                 <br /> <span className="text-accent">Ali Hamza</span>
               </h1>
               <p className="max-w-[500px] mb-9 text-white/80">
-                BS Computer Science student at GC University Faisalabad and a
-                Full Stack MERN Developer. I build responsive web applications,
-                scalable backend APIs, and database-driven systems with clean,
-                maintainable code.
+           Full Stack Developer and BSCS Graduate from GC University Faisalabad, skilled in building responsive applications, scalable APIs, and database-driven systems using modern technologies and AI coding agents like Claude and OpenAI Codex.
               </p>
               {/* btn and socials */}
               <div className="flex flex-col xl:flex-row items-center gap-8">

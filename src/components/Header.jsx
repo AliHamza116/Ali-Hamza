@@ -6,12 +6,15 @@ import { usePathname } from "next/navigation";
 import Nav from "./Nav";
 import { Button } from "./ui/button";
 import MobileNav from "./MobileNav";
+import { useTransition } from "./TransitionContext";
 
 const Header = () => {
   const pathname = usePathname();
   const isHome = pathname === "/";
+  const { trigger } = useTransition();
 
   const handleHireMe = (e) => {
+    trigger();
     if (isHome) {
       e.preventDefault();
       const el = document.getElementById("contact");

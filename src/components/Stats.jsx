@@ -4,9 +4,10 @@ import CountUp from "react-countup";
 
 const stats = [
   {
-    num: 1,
+    num: 1.5,
     suffix: "+",
-    text: "Year Of Experience",
+    decimals: 1,
+    text: "Years Of Experience",
   },
   {
     num: 14,
@@ -36,6 +37,7 @@ const Stats = () => {
                 <CountUp
                   end={item.num}
                   suffix={item.suffix || ""}
+                  decimals={item.decimals || 0}
                   duration={5}
                   delay={3}
                   className="text-4xl xl:text-6xl font-extrabold"

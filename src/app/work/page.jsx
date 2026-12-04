@@ -37,6 +37,22 @@ const projects = [
   },
   {
     num: "02",
+    title: "PackDash",
+    category: "SaaS Application",
+    description:
+      "A production SaaS app built at Kineteck Solutions. PackDash helps Shopify merchants build customer trust by recording packing videos for every order, with AI-powered video analysis that assists users with smart insights, and automatically sending them via email with OTP verification reducing false claims and improving delivery transparency.",
+    stack: [
+      { name: "React.js" },
+      { name: "Polaris" },
+      { name: "Node.js" },
+      { name: "Express" },
+      { name: "GraphQL" },
+      { name: "PostgreSQL" },
+    ],
+    image: "/assets/work/thumb2.png",
+  },
+  {
+    num: "03",
     title: "SmartStockAI",
     category: "Inventory Management System",
     description:
@@ -51,11 +67,11 @@ const projects = [
       { name: "Gemini AI" },
       { name: "Tavily" },
     ],
-    image: "/assets/work/thumb2.png",
+    image: "/assets/work/thumb3.png",
     live: "https://smartstockai-fyp.vercel.app/",
   },
   {
-    num: "03",
+    num: "04",
     title: "Travel App",
     category: "Travel App",
     description:
@@ -65,50 +81,21 @@ const projects = [
       { name: "Tailwind.css" },
       { name: "Next.js 15" },
     ],
-    image: "/assets/work/thumb3.png",
+    image: "/assets/work/thumb4.png",
     live: "https://travel-app-phi.vercel.app/",
     github: "https://github.com/AliHamza116/travel_app.git",
   },
   {
-    num: "04",
+    num: "05",
     title: "Marketing app",
     category: "Zeta Marketing Theme",
     description:
       "A responsive, dark-themed marketing web application built with React.js and Tailwind CSS during my time at Three Arrows Company.",
     stack: [{ name: "Html 5" }, { name: "Tailwind.css" }, { name: "React.js" }],
-    image: "/assets/work/thumb4.png",
+    image: "/assets/work/thumb5.png",
     live: "https://zeta-dark.vercel.app/",
     github: "https://github.com/AliHamza116/Zeta.git",
   },
-  // {
-  //   num: "04",
-  //   category: "Stock Management System",
-  //   title: "Stock Management System",
-  //   description:
-  //     "A full stack project built with Next.js, providing robust functionality for real-time inventory management and seamless CRUD operations.",
-  //   stack: [{ name: "Html 5" }, { name: "Css 3" }, { name: "Next.js 15" }],
-  //   image: "/assets/work/thumb4.png",
-  //   live: "https://deploy-stock-management-system.vercel.app/",
-  //   github: "https://github.com/AliHamza116/deploy-stock-management-system.git",
-  // },
-  // {
-  //   num: "04",
-  //   category: "Auth MERN App",
-  //   title: "Auth MERN App",
-  //   description:
-  //     "A full stack authentication system built with MongoDB, Express, React, and Node.js, implementing secure login and signup functionality using JWT and password hashing.",
-  //   stack: [
-  //     { name: "Html 5" },
-  //     { name: "Css 3" },
-  //     { name: "React.js" },
-  //     { name: "Node.js" },
-  //     { name: "Express.js" },
-  //     { name: "MongoDB" },
-  //   ],
-  //   image: "/assets/work/thumb4.png",
-  //   live: "https://deploy-mern-app-4rkf.vercel.app/signup",
-  //   github: "https://github.com/AliHamza116/deploy-mern-app.git",
-  // },
 ];
 
 const Work = () => {
@@ -139,10 +126,36 @@ const Work = () => {
                 {project.num}
               </div>
 
-              {/* project title */}
-              <h2 className="text-[42px] font-bold leading-none text-white group-hover:text-accent transition-all duration-500 capitalize">
-                {project.title}
-              </h2>
+              {/* project title + links */}
+              <div className="flex items-center gap-4">
+                <h2 className="text-[42px] font-bold leading-none text-white group-hover:text-accent transition-all duration-500 capitalize">
+                  {project.title}
+                </h2>
+                {project.live && (
+                  <Link href={project.live} target="_blank" rel="noopener noreferrer">
+                    <TooltipProvider delayDuration={100}>
+                      <Tooltip>
+                        <TooltipTrigger className="w-[50px] h-[50px] rounded-full bg-white/5 flex justify-center items-center group shrink-0">
+                          <BsArrowUpRight className="text-white text-2xl group-hover:text-accent" />
+                        </TooltipTrigger>
+                        <TooltipContent><p>Live Project</p></TooltipContent>
+                      </Tooltip>
+                    </TooltipProvider>
+                  </Link>
+                )}
+                {project.github && (
+                  <Link href={project.github} target="_blank" rel="noopener noreferrer">
+                    <TooltipProvider delayDuration={100}>
+                      <Tooltip>
+                        <TooltipTrigger className="w-[50px] h-[50px] rounded-full bg-white/5 flex justify-center items-center group shrink-0">
+                          <BsGithub className="text-white text-2xl group-hover:text-accent" />
+                        </TooltipTrigger>
+                        <TooltipContent><p>Github repository</p></TooltipContent>
+                      </Tooltip>
+                    </TooltipProvider>
+                  </Link>
+                )}
+              </div>
               {/* project category */}
               <h3 className="text-[20px] font-semibold text-accent/80 capitalize -mt-4">
                 {project.category}
@@ -163,39 +176,8 @@ const Work = () => {
                 ))}
               </ul>
 
-              {/* bordrer */}
+              {/* border */}
               <div className="border border-white/20"></div>
-              {/* buttons */}
-              <div className="flex items-center gap-4 ">
-                {/* live project button */}
-                <Link href={project.live} target="_blank" rel="noopener noreferrer">
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
-                        <BsArrowUpRight className="text-white text-3xl group-hover:text-accent" />
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Live Project</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </Link>
-                {/* github project */}
-                {project.github && (
-                  <Link href={project.github} target="_blank" rel="noopener noreferrer">
-                    <TooltipProvider delayDuration={100}>
-                      <Tooltip>
-                        <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
-                          <BsGithub className="text-white text-3xl group-hover:text-accent" />
-                        </TooltipTrigger>
-                        <TooltipContent>
-                          <p>Github repository</p>
-                        </TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
-                  </Link>
-                )}
-              </div>
             </div>
           </div>
           <div className="w-full xl:w-[50%]">

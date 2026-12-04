@@ -26,11 +26,11 @@ import {
 const about = {
   title: "About me",
   description:
-    "I'm a Full Stack MERN Developer and Software Engineer focused on building responsive, scalable, and database-driven applications. I work across React.js and Next.js interfaces, Node.js and Express.js services, REST and GraphQL APIs, and MongoDB or PostgreSQL databases. I enjoy turning real-world requirements into clean, maintainable solutions and am currently looking for opportunities where I can contribute, learn, and grow with a strong engineering team.",
+    "I'm a Full Stack Developer and Software Engineer focused on building responsive, scalable, and database-driven applications. I work across React.js and Next.js interfaces, Node.js and Express.js services, REST and GraphQL APIs, and MongoDB or PostgreSQL databases.I enjoy turning real-world requirements into clean, maintainable solutions that deliver value, enhance user experiences, and solve complex problems efficiently.",
   info: [
     { fieldName: "Name", fieldValue: "Ali Hamza" },
     { fieldName: "Phone", fieldValue: "(+92) 311 7192869" },
-    { fieldName: "Experience", fieldValue: "1+ Year" },
+    { fieldName: "Experience", fieldValue: "1.5+ Years" },
     { fieldName: "Email", fieldValue: "alihamzastack@gmail.com" },
     { fieldName: "Nationality", fieldValue: "Pakistan" },
     { fieldName: "Languages", fieldValue: "English, Urdu" },
@@ -46,7 +46,7 @@ const experience = {
         <b style={{ color: "#00FF99" }}>Kineteck — Full Time</b>
         <br />
         <b style={{ color: "#FFFFFF" }}>
-          MERN Stack Developer (Nov 2025 – Present)
+          MERN Stack Developer (Nov 2025 – Nov 2026)
         </b>
         <br />
         Developed and maintained full-stack SaaS applications using React.js,

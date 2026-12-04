@@ -7,8 +7,6 @@ import { useTransition } from "./TransitionContext";
 const StairTransition = () => {
   const { key } = useTransition();
 
-  if (key === 0) return null;
-
   return (
     <AnimatePresence mode="wait">
       <motion.div

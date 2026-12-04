@@ -6,23 +6,23 @@ import React from "react";
 const services = [
   {
     num: "01",
-    title: "Full Stack (MERN / Next.js)",
+    title: "Full Stack Development",
     description:
       "Building end-to-end web applications with React.js, Next.js, Node.js, Express.js, and MongoDB or PostgreSQL.",
     href: "",
   },
   {
     num: "02",
-    title: "Front-End Development",
+    title: "MERN Stack / Next.js Development",
     description:
-      "Creating responsive, accessible interfaces with React.js, Next.js, Tailwind CSS, MUI, and Framer Motion.",
+      "From UI to database, I build complete web apps using the MERN stack and Next.js — clean frontend, solid backend, all in one.",
     href: "",
   },
   {
     num: "03",
-    title: "Back-End Development",
+    title: "PERN Stack Development",
     description:
-      "Developing scalable server-side logic and database-driven features with Node.js, Express.js, REST APIs, GraphQL, Prisma, and PostgreSQL.",
+      "Building robust server-side applications and REST APIs using PostgreSQL, Express.js, React.js, and Node.js with Prisma ORM.",
     href: "",
   },
   {
