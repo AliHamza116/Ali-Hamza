@@ -30,7 +30,7 @@ const about = {
   info: [
     { fieldName: "Name", fieldValue: "Ali Hamza" },
     { fieldName: "Phone", fieldValue: "(+92) 311 7192869" },
-    { fieldName: "Experience", fieldValue: "1.5+ Years" },
+    { fieldName: "Experience", fieldValue: "2+ Years" },
     { fieldName: "Email", fieldValue: "alihamzastack@gmail.com" },
     { fieldName: "Nationality", fieldValue: "Pakistan" },
     { fieldName: "Languages", fieldValue: "English, Urdu" },

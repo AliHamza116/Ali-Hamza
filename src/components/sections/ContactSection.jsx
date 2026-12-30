@@ -29,7 +29,7 @@ const info = [
   {
     icon: <FaMapMarkerAlt />,
     title: "Address",
-    description: "Lahore, Punjab, Pakistan",
+    description: "Faisalabad, Punjab, Pakistan",
   },
 ];
 
